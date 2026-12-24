@@ -1,0 +1,2 @@
+# dlxtech.admin
+edudlx.dlxtechadmin
